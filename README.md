@@ -42,5 +42,3 @@ A dynamic and responsive Recipe Application built using **React JS** that allows
 - **Public API:** [TheMealDB](https://www.themealdb.com/api.php)
 
 ---
-
-## 📁 Project Structure
